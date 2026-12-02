@@ -29,5 +29,6 @@ Corporate strategy work across digital platforms, healthcare technology, and AI-
 ## Profiles
 
 - [LinkedIn](https://www.linkedin.com/in/qqian/)
+- [Google Scholar](https://scholar.google.com/citations?user=s3l0J4QAAAAJ&hl=en)
 - [ORCID](https://orcid.org/0009-0000-3578-4384)
 - [Business & Investment Intelligence documentation](https://alfredqianqian.github.io/Business-Investment-Intelligence/)
