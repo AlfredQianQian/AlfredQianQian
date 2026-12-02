@@ -32,3 +32,4 @@ My industry experience spans corporate strategy, business planning, and new-busi
 - [Google Scholar](https://scholar.google.com/citations?user=s3l0J4QAAAAJ&hl=en)
 - [ORCID](https://orcid.org/0009-0000-3578-4384)
 - [Business & Investment Intelligence documentation](https://alfredqianqian.github.io/Business-Investment-Intelligence/)
+- [AI-Native Business Casebook documentation](https://alfredqianqian.github.io/ai-native-business-casebook/)
