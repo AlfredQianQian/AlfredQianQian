@@ -2,13 +2,11 @@
 
 **Corporate Strategy | AI-Enabled Business Transformation | Business Model Innovation**
 
-A corporate strategy practitioner and researcher exploring how AI reshapes businesses.
+Corporate strategy practitioner and EngD researcher exploring how AI reshapes business models, organisational capabilities, and knowledge-intensive work.
 
-I work at the intersection of corporate strategy, business model innovation, and emerging technologies. My professional experience spans digital platforms, healthcare technology, and AI-enabled products.
+My industry experience spans corporate and business-unit strategy, strategic planning, market and investment analysis, and new-business development across digital platforms, healthcare technology, and AI-enabled products.
 
-My work covers corporate and business-unit strategy, strategic planning, market and investment analysis, and new-business incubation. I focus on translating market and technological shifts, particularly AI, into strategic choices, viable business models, and sustainable growth opportunities.
-
-Alongside industry practice, I am an EngD candidate at The Hong Kong Polytechnic University, where my research examines AI-enabled business transformation, digital intermediaries, and the governance of AI-generated analytical work. ORCID: [0009-0000-3578-4384](https://orcid.org/0009-0000-3578-4384).
+Alongside industry practice, my research examines AI-enabled business transformation, digital intermediation, and the governance of AI-generated analytical work.
 
 ## Professional experience
 
