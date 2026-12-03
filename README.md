@@ -1,7 +1,5 @@
 # QIAN QIAN (Alfred)
 
-**Corporate Strategy | AI-Enabled Business Transformation | Business Model Innovation**
-
 Corporate strategy practitioner and EngD researcher exploring how AI reshapes business models, organisational capabilities, and knowledge-intensive work.
 
 My industry experience spans corporate and business-unit strategy, strategic planning, market and investment analysis, and new-business development across digital platforms, healthcare technology, and AI-enabled products.
