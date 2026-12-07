@@ -30,7 +30,7 @@ The two projects study different objects: established businesses and investment 
 
 ## Profiles
 
-- [LinkedIn](https://www.linkedin.com/in/qqian/)
+- [LinkedIn](https://www.linkedin.com/in/qian-qian-alfred/)
 - [Google Scholar](https://scholar.google.com/citations?user=s3l0J4QAAAAJ&hl=en)
 - [ORCID](https://orcid.org/0009-0000-3578-4384)
 - [Business & Investment Intelligence documentation](https://alfredqianqian.github.io/Business-Investment-Intelligence/)
